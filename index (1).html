@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content Chai - AI-Powered Content for India</title>
+    <style>
+        :root {
+            --primary: #2563eb; /* Vibrant blue */
+            --secondary: #f97316; /* Chai orange */
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --accent: #f1f5f9;
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--dark);
+            line-height: 1.6;
+            background-color: #fff;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        /* Header & Navigation */
+        header {
+            background: #fff;
+            padding: 1.5rem 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-img {
+            height: 100px; /* Adjust as needed */
+            max-width: 100%;
+        }
+        .nav-links a { margin-left: 2rem; text-decoration: none; color: var(--dark); font-weight: 500; }
+        .nav-links a:hover { color: var(--primary); }
+        .cta-button {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .cta-button:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+        /* Hero Section */
+        .hero {
+            padding: 6rem 0;
+            text-align: center;
+            background: linear-gradient(to bottom, #fff, #f1f5f9);
+        }
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 1.5rem;
+        }
+        .hero h1 span { color: var(--secondary); }
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 700px;
+            margin: 0 auto 2.5rem auto;
+            color: #64748b;
+        }
+        .email-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 1rem;
+        }
+        .email-input {
+            flex-grow: 1;
+            padding: 1rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        /* Sections */
+        section { padding: 5rem 0; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { font-size: 2.5rem; font-weight: 700; margin-bottom: 1rem; }
+        .section-title p { color: #64748b; max-width: 600px; margin: 0 auto; }
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .feature-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background-color: var(--accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem auto;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+        /* Testimonials */
+        .testimonials { background-color: var(--accent); }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .testimonial-card {
+            background: #fff;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+        .testimonial-text { font-style: italic; margin-bottom: 1rem; }
+        .testimonial-author { font-weight: 600; }
+        /* FAQ */
+        .faq-grid {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 1.5rem;
+        }
+        .faq-question {
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        /* Final CTA */
+        .final-cta { text-align: center; background: linear-gradient(to bottom, #f1f5f9, #fff); }
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: #cbd5e1;
+            padding: 3rem 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#"><img src="logo.jpg" alt="Content Chai Logo" class="logo-img"></a>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#testimonials">Testimonials</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <a href="#signup" class="cta-button">Get Early Access</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="signup">
+        <div class="container">
+            <h1>Brew the perfect content. <br><span>Made for India.</span></h1>
+            <p>Content Chai is your AI co-writer that understands the nuances of the Indian audience. Generate relatable blog ideas, social media posts, and marketing copy in seconds.</p>
+            <form class="email-form" action="#" method="POST">
+                <input type="email" class="email-input" placeholder="Your email address" required>
+                <button type="submit" class="cta-button">Join Waitlist</button>
+            </form>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="section-title">
+                <h2>Tired of generic content?</h2>
+                <p>Most AI tools don't get the Indian context. The jokes fall flat. The references miss the mark. Content Chai is built from the ground up to resonate here.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" style="background-color: var(--accent);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Your content, on tap.</h2>
+                <p>Powerful features designed for creators and businesses in India.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🇮🇳</div>
+                    <h3>Indian Context Engine</h3>
+                    <p>Generates content with local slang, festivals, and cultural references that actually connect.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>1-Click Ideas</h3>
+                    <p>Beat writer's block. Get dozens of relevant topics and headlines for your niche in one click.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Multi-Format Output</h3>
+                    <p>From long-form blogs and YouTube scripts to short Twitter threads and Instagram captions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Loved by content creators</h2>
+                <p>Don't just take our word for it.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Finally, an AI that suggests 'Chai pe charcha' as a blog topic instead of 'Coffee break discussions'. It's a game-changer!"</p>
+                    <p class="testimonial-author">— Priya S., Lifestyle Blogger</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The content ideas are so relatable to my audience in Mumbai. My engagement has doubled since I started using Content Chai."</p>
+                    <p class="testimonial-author">— Rohan M., Social Media Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="container">
+            <div class="section-title">
+                <h2>Questions? We have answers.</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h4 class="faq-question">What is Content Chai?</h4>
+                    <p>Content Chai is an AI-powered writing assistant specifically tuned to generate marketing and content ideas that resonate with Indian audiences.</p>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">How is this different from ChatGPT?</h4>
+                    <p>While ChatGPT is a general-purpose tool, Content Chai is specialized. It's pre-trained on successful Indian content patterns, saving you time and prompt engineering effort.</p>
+                </div>
+                <div class="faq-item">
+                    <h4 class="faq-question">When will it be available?</h4>
+                    <p>We are launching soon to a limited number of users. Sign up for the waitlist to get early access and a launch discount!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-cta">
+        <div class="container">
+            <div class="section-title">
+                <h2>Ready to brew better content?</h2>
+                <p>Join the waitlist and be the first to get access.</p>
+            </div>
+            <a href="#signup" class="cta-button">Get Early Access</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2025 Content Chai. Made with ☕ and ❤️ in India.</p>
+            <p>Founders : Khyan Sharma and Ronak Baghel.</p>
+        </div>
+    </footer>
+</body>
+</html>
